@@ -1,5 +1,7 @@
 # ;setup
 
+### ADMIN ONLY
+
 ### Setup LottoBotto for your server
 
 Command Format: `;setup [category] [value]`
