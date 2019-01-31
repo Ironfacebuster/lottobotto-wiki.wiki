@@ -1,19 +1,19 @@
 # LottoBotto Commands Home
-This is the home page of commands, click on the command you need help with to go to its page.
+This is the home page of commands, click on the command you need help with to go to its help page.
 
 ### Essentials
-* **;bal**
-* **;daily**
+* **[;bal](https://github.com/Ironfacebuster/lottobotto-wiki/wiki/Command:-bal)**
+* **[;daily](https://github.com/Ironfacebuster/lottobotto-wiki/wiki/Command:-daily)**
 
 ### Casino Games
-* **;flip**
-* **;roll**
-* **;spin**
+* **[;flip](https://github.com/Ironfacebuster/lottobotto-wiki/wiki/Command:-flip)**
+* **[;roll](https://github.com/Ironfacebuster/lottobotto-wiki/wiki/Command:-roll)**
+* **[;spin](https://github.com/Ironfacebuster/lottobotto-wiki/wiki/Command:-spin)**
 
 ### Admin Commands
-* **;setup**
-* **;setprefix**
+* **[;setup](https://github.com/Ironfacebuster/lottobotto-wiki/wiki/Command:-setup)**
+* **[;setprefix](https://github.com/Ironfacebuster/lottobotto-wiki/wiki/Command:-setprefix)**
 
 ### Extra Commands
-* **;ping**
-* **;support**
+* **[;ping](https://github.com/Ironfacebuster/lottobotto-wiki/wiki/Command:-ping)**
+* **[;support](https://github.com/Ironfacebuster/lottobotto-wiki/wiki/Command:-support)**
