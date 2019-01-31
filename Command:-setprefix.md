@@ -1,8 +1,8 @@
 # ;setprefix
 
-### Set LottoBotto's prefix for your server.
-
 ### ADMIN ONLY
+
+### Set LottoBotto's prefix for your server.
 
 Command Format: `;setprefix [prefix]`
 
