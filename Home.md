@@ -19,4 +19,4 @@ This is the home page of commands, click on the command you need help with to go
 * **[;ping](https://github.com/Ironfacebuster/lottobotto-wiki/wiki/Command:-ping)**
 * **[;support](https://github.com/Ironfacebuster/lottobotto-wiki/wiki/Command:-support)**
 
-## Planned Commands
+## [Planned Commands](https://github.com/Ironfacebuster/lottobotto-wiki/wiki/Planned-Commands)
