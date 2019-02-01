@@ -20,3 +20,5 @@ This is the home page of commands, click on the command you need help with to go
 * **[;support](https://github.com/Ironfacebuster/lottobotto-wiki/wiki/Command:-support)**
 
 ### [Planned Commands](https://github.com/Ironfacebuster/lottobotto-wiki/wiki/Planned-Commands)
+
+### [Why is there a delay before I can use a command?](https://github.com/Ironfacebuster/lottobotto-wiki/wiki/Why-is-there-a-delay-before-I-can-use-a-command%3F)
