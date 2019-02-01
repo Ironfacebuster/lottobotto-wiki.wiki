@@ -4,7 +4,7 @@ This is the home page of commands, click on the command you need help with to go
 ### Essentials
 * **[;bal](https://github.com/Ironfacebuster/lottobotto-wiki/wiki/Command:-bal)**
 * **[;daily](https://github.com/Ironfacebuster/lottobotto-wiki/wiki/Command:-daily)**
-* **[;help](https://github.com/Ironfacebuster/lottobotto-wiki/wiki)**
+* **[;help](https://github.com/Ironfacebuster/lottobotto-wiki/wiki/Command:-help)**
 
 ### Casino Games
 * **[;flip](https://github.com/Ironfacebuster/lottobotto-wiki/wiki/Command:-flip)**
