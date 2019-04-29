@@ -1,6 +1,8 @@
 # LottoBotto Commands Home
 This is the home page of commands, click on the command you need help with to go to its help page.
 
+**Unable to use some commands? Try [here.](https://github.com/Ironfacebuster/lottobotto-wiki/wiki/Why-Can't-I-Use-Certain-Commands%3F)**
+
 ### Essentials
 * **[;bal](https://github.com/Ironfacebuster/lottobotto-wiki/wiki/Command:-bal)**
 * **[;daily](https://github.com/Ironfacebuster/lottobotto-wiki/wiki/Command:-daily)**
