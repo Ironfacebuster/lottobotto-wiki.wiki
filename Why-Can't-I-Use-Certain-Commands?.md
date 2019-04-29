@@ -12,4 +12,4 @@ When inviting the bot, please make sure you allow the following permissions
 
 **2.** Permission to use external emojis. Required for commands such as flip or spin.
 
-**3.** Permission to send embeds. Required to send balance message
+**3.** Permission to send embeds. Required to send balance message and various commands.
